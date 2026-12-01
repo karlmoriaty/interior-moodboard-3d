@@ -26,10 +26,9 @@
 | 地址 | 说明 |
 |---|---|
 | **[腾讯云 CloudBase](https://godfather-d5gue4af7d05465c7-1533868564.tcloudbaseapp.com/)** | 国内最快，推荐。首次打开会有一页腾讯云的默认域名风险提示，点「确定访问」即可 |
-| **[WorkBuddy 分享链接](https://interior-moodboard-50469.app.workbuddy.host/?sharecode=N64EY5CJBF)** | 备用，链接带分享码 |
-| [GitHub Pages](https://karlmoriaty.github.io/interior-moodboard-3d/) | 部署的是源码版，首次加载要拉取各个 js 文件，比上两条慢 |
+| [GitHub Pages](https://karlmoriaty.github.io/interior-moodboard-3d/) | 部署的是源码版，首次加载要拉取各个 js 文件，比上一条慢 |
 
-三个地址内容一致。离线用请往下看「跑起来」。
+两处地址内容一致。离线用请往下看「跑起来」。
 
 ---
 
@@ -371,5 +370,5 @@ moodroom/
 ---
 
 <p align="center">
-<sub>用 Claude Code + Sonnet 5 开发 · 模型全部自制 · 无第三方素材</sub>
+<sub>设计与开发：<a href="https://github.com/karlmoriaty">karlmoriaty</a> · © 2026 karlmoriaty 版权所有 · 模型全部自制 · 无第三方素材 · 使用 Codex + sol6.2 制作</sub>
 </p>
