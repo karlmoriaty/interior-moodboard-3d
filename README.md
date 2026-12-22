@@ -2,6 +2,8 @@
 
 **一间剖开的房间。把材质拖到墙上，把家具挪来挪去，拉一拉太阳。**
 
+本项目展示的 3D 室内场景由 **[GloamingLegend](https://github.com/karlmoriaty/GloamingLegend)**（面向 three.js 的自研场景工具链/引擎）开发并导出为 glTF/GLB 资产，再由本仓库的 three.js 运行时负责加载、交互与后处理渲染。
+
 <table>
 <tr>
 <td width="50%"><img src="docs/shots/warm-hero.jpg" alt="暖光客厅 · 全景"></td>
